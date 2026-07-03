@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fase 1 - O chamado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= TELA 1: A HISTÓRIA ================= -->
+    <div id="historia">
+
+        <!-- Container que integra imagem + texto de forma colada -->
+        <div class="cenario-container">
+            <img src="img/hospital_fase1.png" alt="Hospital da Fase 1" class="imagem-cenario">
+            
+            <!-- Agora o texto fica integrado embaixo da foto, no mesmo estilo da delegacia -->
+            <div class="texto-integrado">
+                <p>Um tratamento experimental contra o câncer prometia mudar a medicina…</p>
+                <p>Mas algo deu errado.</p>
+                <p>Os pacientes começaram a se transformar em criaturas violentas.</p>
+                <p>O hospital tornou-se o marco zero do surto.</p>
+                <p>Em meio ao caos Meg consegue um rádio e entra em contato com seu pai, Harry.</p>
+                <p><strong>Texas, Calvert.</strong></p>
+                <p>Harry recebe uma comunicação de emergência vinda de Ohio.</p>
+                <p>O rádio falha em vários momentos, mas uma coisa fica clara: Meg ainda está viva.</p>
+            </div>
+        
+
+        <h3>O que ele faz?</h3>
+
+        <button onclick="f1_opcao1()">
+            Sair imediatamente do Texas para Ohio
+        </button>
+
+        <button onclick="f1_opcao2()">
+            Ficar em casa e esperar por mais informações
+        </button>
+
+        </div>
+    </div>
+
+
+    <!-- ================= TELA 2: O DESAFIO DA MOCHILA ================= -->
+    <div id="desafio" style="display:none;">
+
+        <div class="cenario-container">
+            <img src="img/delegacia-fase1.png" alt="Desafio Mochila fase 1" class="imagem-cenario">
+
+            <div class="desafio-sobreposto">
+                <h2>Desafio 1 - A mochila</h2>
+                
+                <p>Harry precisa sair imediatamente para Ohio. Escolha exatamente 3 itens essenciais:</p>
+
+                <div class="lista-itens">
+                    <label><input type="checkbox" name="item"> Lanterna</label><br>
+                    <label><input type="checkbox" name="item"> Água</label><br>
+                    <label><input type="checkbox" name="item"> Kit de primeiros socorros</label><br>
+                    <label><input type="checkbox" name="item"> Mapa</label><br>
+                    <label><input type="checkbox" name="item"> Violão</label><br>
+                    <label><input type="checkbox" name="item"> Almofada</label><br>
+                    <label><input type="checkbox" name="item"> Notebook</label><br>
+                    <label><input type="checkbox" name="item"> Comida enlatada</label><br>
+                </div>
+
+                <button onclick="verificarMochila()" class="botao-desafio">
+                    Verificar itens
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

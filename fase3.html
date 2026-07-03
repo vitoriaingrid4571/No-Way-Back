@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fase 3 - O Posto</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="historia">
+
+    <div class="cenario-container">
+
+        <img src="img/posto-fase3.png"
+             alt="Posto Abandonado"
+             class="imagem-cenario">
+
+        <div class="texto-integrado">
+
+            <p>Depois de muitas horas dirigindo, Harry percebe que o combustível da viatura está chegando ao fim.</p>
+
+            <p>Sem opção, ele decide parar em um posto de gasolina aparentemente abandonado.</p>
+
+            <p>O local está silencioso.</p>
+
+            <p>Carros estão espalhados pelo pátio.</p>
+
+            <p>Algumas bombas de combustível foram destruídas.</p>
+
+            <p>A energia caiu.</p>
+
+            <p>
+                Harry sabe que, se não encontrar uma maneira de religar o sistema e abastecer a viatura,
+                nunca chegará ao hospital onde Meg o espera.
+            </p>
+
+            <p>
+                Ao entrar na loja de conveniência, ele encontra tudo revirado.
+            </p>
+
+            <p>
+                Atrás do balcão, uma porta entreaberta leva até a sala do gerador.
+            </p>
+
+            <p>
+                Sobre o painel existe um procedimento de emergência e, sobre uma mesa, um papel rasgado com informações importantes.
+            </p>
+
+            <button onclick="mostrarDesafio()">
+                Ele precisa decidir
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= DESAFIO ================= -->
+
+<div id="desafio" style="display:none;">
+
+    <div class="cenario-container">
+
+        <img src="img/paineleletrico-3.png"
+             alt="Painel Elétrico"
+             class="imagem-cenario">
+
+        <div class="texto-integrado">
+
+            <h2>Desafio 3 - Painel Elétrico</h2>
+
+            <p><strong>PROCEDIMENTO DE EMERGÊNCIA</strong></p>
+
+            <p>1. Sistema Principal</p>
+            <p>2. Alimentação</p>
+            <p>3. Bombas</p>
+            <p>4. Confirmar</p>
+
+            <br>
+
+            <p><strong>Papel encontrado sobre a mesa:</strong></p>
+
+            <p>Sistema Principal = C</p>
+            <p>Alimentação = A</p>
+            <p>Bombas = D</p>
+            <p>Confirmar = B</p>
+
+            <br>
+
+            <h3>Painel</h3>
+
+            <button onclick="painel('A')">A</button>
+            <button onclick="painel('B')">B</button>
+
+            <br><br>
+
+            <button onclick="painel('C')">C</button>
+            <button onclick="painel('D')">D</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

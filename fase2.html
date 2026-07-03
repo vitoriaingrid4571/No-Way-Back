@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fase 2 - A Jornada</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HISTÓRIA -->
+
+    <div id="historia">
+
+        <div class="cenario-container">
+
+            <img src="img/mapad-fase2.png" alt="Mapa da Fase 2" class="imagem-cenario">
+
+            <div class="texto-integrado">
+
+                <p>
+                    Harry parte em sua jornada para encontrar Meg. Ele precisa escolher a melhor rota através do mapa.
+                </p>
+
+                <p>
+                    Ao ligar o rádio da viatura no Canal 19, a estática é cortada pela voz desesperada de um caminhoneiro:
+                </p>
+
+                <p>
+                    <em>
+                        "A rodovia expressa virou um cemitério de carros batidos e o centro da cidade está em chamas com aquelas coisas correndo atrás de todo mundo! Quem estiver saindo do Texas, o único escape limpo que restou foi o desvio pelo norte!"
+                    </em>
+                </p>
+
+                <p>
+                    O sinal cai.
+                    Harry olha para o mapa e precisa decidir agora qual caminho pegar.
+                </p>
+
+                <p>
+                    <strong>Qual rota ele escolhe?</strong>
+                </p>
+
+                <button onclick="mostrarDesafio()">
+                    Continuar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DESAFIO -->
+
+    <div id="desafio" style="display: none;">
+
+        <div class="cenario-container">
+
+            <img src="img/mapa_fase2.png" alt="Mapa da Fase 2" class="imagem-cenario">
+
+            <h3>Desafio 2 - Escolha a rota</h3>
+
+            <div class="botoes-mapa">
+
+                <button onclick="rotaA()">
+                    Escolher Rota A (Desvio pelo Norte)
+                </button>
+
+                <button onclick="rotaB()">
+                    Escolher Rota B (Rodovia Expressa)
+                </button>
+
+                <button onclick="rotaC()">
+                    Escolher Rota C (Centro da Cidade)
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

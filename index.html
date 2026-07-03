@@ -1,12 +1,37 @@
 <!DOCTYPE html>
-<html lang="br-PT">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>No Way Back</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
+    <h1>No Way Back</h1>
+
+    <h2>Login</h2>
+
+    <label>Usuário:</label>
+    <input type="text" id="loginUser">
+
+    <label>Senha:</label>
+    <input type="password" id="loginPass">
+
+    <button onclick="login()">Entrar</button>
+
+    <hr>
+
+    <p>Não tem conta?</p>
+
+    <button onclick="window.location.href='cadastro.html'">
+        Criar cadastro
+    </button>
+
+    <script src="script.js"></script>
+
 </body>
-<script src="script.js"></script>
 </html>
